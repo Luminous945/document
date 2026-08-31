@@ -1,6 +1,11 @@
 export default {
 
-    title: "CAMDataStudio快速使用指南",
+    title: "文档",
 
+    base: "/document/",
+
+    themeConfig: {
+
+    }
    
 }
